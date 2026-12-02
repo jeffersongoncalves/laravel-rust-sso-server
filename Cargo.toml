@@ -27,7 +27,10 @@ laravel-rust = { version = "0.1.4", default-features = false, features = ["datab
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 
 # RSA key generation is very slow unoptimized; keep it fast in tests.
-[profile.dev.package.num-bigint-dig]
+[profile.dev.package.crypto-bigint]
+opt-level = 3
+
+[profile.dev.package.crypto-primes]
 opt-level = 3
 
 [profile.dev.package.rsa]
