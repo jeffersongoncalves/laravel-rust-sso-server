@@ -2,6 +2,10 @@
 
 # Laravel Rust SSO Server
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sso-server?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sso-server/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sso-server/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sso-server/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-sso-server?style=flat-square)](LICENSE.md)
+
 SSO server (identity provider) for [Laravel for Rust](https://laravel.com/rust). It provides:
 
 - OAuth2 authorization code with PKCE (S256).
