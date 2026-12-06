@@ -174,7 +174,7 @@ pub fn generate_key_pair(keep: Option<usize>) -> laravel::Result<String> {
     use rsa::pkcs1::EncodeRsaPrivateKey;
     let config = config();
     std::fs::create_dir_all(&config.keys_path)?;
-    let key = rsa::RsaPrivateKey::new(&mut rand::thread_rng(), 2048)
+    let key = rsa::PrivateKey::new(&mut rand::rng(), 2048)
         .map_err(|error| laravel::Error::msg(format!("Unable to generate an RSA key: {error}")))?;
     let der = key
         .to_pkcs1_der()
@@ -907,8 +907,7 @@ impl<U: Authenticatable, S: ServesSsoUsers> ServiceProvider for SsoServerService
 
     fn register(&self, app: &mut Registrar) {
         app.instance(self.users.clone());
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<CreateClientCommand>();
         app.commands().add::<GenerateKeysCommand>();
         app.commands().add::<PruneCommand>();
@@ -939,3 +938,5 @@ impl<U: Authenticatable, S: ServesSsoUsers> ServiceProvider for SsoServerService
         });
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");

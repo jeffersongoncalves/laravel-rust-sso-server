@@ -1,6 +1,6 @@
 [package]
 name = "laravel-rust-sso-server"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 description = "SSO server for Laravel for Rust: OAuth2 authorization code + PKCE, RS256 access tokens with rotating keys and JWKS, signed userinfo, single logout webhooks"
@@ -12,8 +12,8 @@ keywords = ["laravel", "sso", "oauth2", "identity-provider", "jwt"]
 base64 = "0.22"
 hex = "0.4"
 hmac = "0.13.0"
-laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
-rand = "0.8"
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+rand = "0.10"
 ring = "0.17"
 rsa = "0.10"
 serde = "1"
@@ -23,7 +23,7 @@ sha2 = "0.11.3"
 tracing = "0.1"
 
 [dev-dependencies]
-laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 
 # RSA key generation is very slow unoptimized; keep it fast in tests.
