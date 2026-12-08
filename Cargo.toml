@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-sso-server"
+name = "jeffersongoncalves-laravel-rust-sso-server"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "SSO server for Laravel for Rust: OAuth2 authorization code + PKCE
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-sso-server"
 keywords = ["laravel", "sso", "oauth2", "identity-provider", "jwt"]
+
+[lib]
+name = "laravel_rust_sso_server"
 
 [dependencies]
 base64 = "0.23"

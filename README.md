@@ -23,7 +23,7 @@ Rust port of [jeffersongoncalves/laravel-sso-server](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-sso-server = "0.2"
+jeffersongoncalves-laravel-rust-sso-server = "0.2"
 ```
 
 The crate enables `laravel-rust`'s `database` feature. Your app picks the driver.
