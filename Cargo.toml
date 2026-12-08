@@ -9,7 +9,7 @@ repository = "https://github.com/jeffersongoncalves/laravel-rust-sso-server"
 keywords = ["laravel", "sso", "oauth2", "identity-provider", "jwt"]
 
 [dependencies]
-base64 = "0.22"
+base64 = "0.23"
 hex = "0.4"
 hmac = "0.13.0"
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
