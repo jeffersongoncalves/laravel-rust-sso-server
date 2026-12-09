@@ -1484,6 +1484,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
+name = "jeffersongoncalves-laravel-rust-sso-server"
+version = "0.2.0"
+dependencies = [
+ "base64 0.23.1",
+ "hex",
+ "hmac",
+ "laravel-rust",
+ "rand 0.10.4",
+ "ring",
+ "rsa",
+ "serde",
+ "serde_json",
+ "serde_urlencoded",
+ "sha2",
+ "tokio",
+ "tracing",
+]
+
+[[package]]
 name = "jiff"
 version = "0.2.46"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2172,25 +2191,6 @@ dependencies = [
  "tokio",
  "ulid",
  "uuid",
-]
-
-[[package]]
-name = "laravel-rust-sso-server"
-version = "0.2.0"
-dependencies = [
- "base64 0.23.1",
- "hex",
- "hmac",
- "laravel-rust",
- "rand 0.10.4",
- "ring",
- "rsa",
- "serde",
- "serde_json",
- "serde_urlencoded",
- "sha2",
- "tokio",
- "tracing",
 ]
 
 [[package]]
